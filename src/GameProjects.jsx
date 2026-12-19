@@ -2,14 +2,15 @@ import ProjectCardTemplate from "./Templates/ProjectCardTemplate.jsx";
 
 import BedmimeImage from "./assets/images/BedmimeTitle.png";
 import ProjectOVERDRAFT from "./assets/images/ProjectOverdraftPitchSlide.png";
+import MyojiTitleCard from "./assets/images/MyojiTitleCard.png";
 
 // Add tools used to page that further describes project
 export default function GameProjects() {
   return (
     <div className="flex flex-col bg-linear-to-l to-warmWhite from-mainWhite">
       <ProjectCardTemplate
-        ProjectTitle="Project OVERDRAFT"
-        ProjectImageSrc={ProjectOVERDRAFT}
+        ProjectTitle="Myoji"
+        ProjectImageSrc={MyojiTitleCard}
         ProjectDescription={`Producer, Lead Gameplay Engineer
             
             Active Indie Development Project (Aug - Dec 2026)
@@ -18,13 +19,11 @@ export default function GameProjects() {
         ProjectToolsUsed={`Godot, Trello`}
         ProjectNotes={`- Constructed core backend architecture for stylized doom-like environments
           
-          - Developed intelligent and procedural enemy AI systems
-          
           - Implemented a variety of interesting and game-defining mechanics
           
           - Lead and organized team with vastly different creative approaches on a common project`}
-        ProjectOverviewPath={`/games/overdraft`}
-        ProjectButtonTitle={`Project OVERDRAFT`}
+        ProjectOverviewPath={`/games/myoji`}
+        ProjectButtonTitle={`Myoji`}
         ProjectPlatformTitle={`Itch.io`}
         ProjectPlatformLink={`#`}
       />
